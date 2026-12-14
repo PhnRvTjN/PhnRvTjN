@@ -1,4 +1,4 @@
-# PhnRvTjN
+# Phani Ravi Teja Nunna
 
 PhD student in computational materials science. My research uses atomistic simulation to study ion transport in solid-state electrolytes. I also apply optimization and routing methods to campus transportation operations.
 
